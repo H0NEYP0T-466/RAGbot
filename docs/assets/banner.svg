@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="300" viewBox="0 0 1200 300"><title id="title">RAGbot</title><desc id="desc">Ask questions against your documents. Original stylized product illustration.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12152e"/><stop offset="1" stop-color="#29295a"/></linearGradient></defs><rect x="1" y="1" width="1198" height="298" rx="26" fill="url(#bg)" stroke="#aeb8ff" stroke-opacity=".5" stroke-width="2"/><path d="M680 24v252" stroke="#aeb8ff" stroke-opacity=".2" stroke-width="2"/><g font-family="system-ui, sans-serif"><rect x="56" y="63" width="46" height="5" rx="2" fill="#aeb8ff"/><text x="116" y="73" fill="#aeb8ff" font-size="23" font-weight="700" letter-spacing="1">RETRIEVAL / CHAT</text><text x="54" y="149" fill="#ffffff" font-size="62" font-weight="740">RAGbot</text><text x="57" y="202" fill="#aeb8ff" font-size="29" font-weight="500">Ask questions against your documents</text><g font-family="system-ui,sans-serif"><g stroke="#8c9ae9" stroke-width="2" fill="#222b58"><rect x="739" y="61" width="120" height="166" rx="14"/><rect x="751" y="48" width="120" height="166" rx="14"/></g><g stroke="#aeb8ff" stroke-width="6" stroke-linecap="round"><path d="M770 80h80M770 103h68M770 126h80M770 149h48M770 172h74"/></g><path d="M881 132h56" stroke="#b8c1ff" stroke-width="4"/><path d="M927 122l12 10-12 10" fill="none" stroke="#b8c1ff" stroke-width="4"/><rect x="945" y="48" width="201" height="196" rx="24" fill="#353d78" stroke="#abb6ff"/><rect x="962" y="75" width="128" height="39" rx="13" fill="#b8c1ff"/><path d="M982 114v12l16-12" fill="#b8c1ff"/><g fill="#e8eafc"><rect x="997" y="136" width="125" height="15" rx="7"/><rect x="997" y="161" width="102" height="15" rx="7"/><rect x="997" y="186" width="114" height="15" rx="7"/></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">RAGbot</title><desc id="desc">Documents are represented as paper slices, selected by FAISS retrieval, then passed to an LLM response.</desc>
+<rect width="1200" height="300" rx="16" fill="#f0eee8"/>
+<g font-family="sans-serif">
+<text x="600" y="62" text-anchor="middle" font-size="53" font-weight="bold" fill="#211b2c">RAGbot</text>
+<text x="600" y="94" text-anchor="middle" font-size="20" fill="#46516b">Document retrieval meets conversational AI.</text>
+<path d="M178 180C301 180 323 147 425 147S543 194 600 194 731 152 803 152 898 183 1003 183" fill="none" stroke="#73809b" stroke-width="2.5" stroke-dasharray="6 7"/>
+<g transform="translate(66 113)">
+<path d="M45 0H130L150 20V134H45Z" fill="#ddd7e7" stroke="#ada3bd" stroke-width="2"/>
+<path d="M25 14H110L130 34V148H25Z" fill="#cfd8eb" stroke="#8294b8" stroke-width="2"/>
+<path d="M0 28H84L105 49V161H0Z" fill="#fff" stroke="#46516b" stroke-width="2"/>
+<path d="M84 28V49H105" fill="#dbe5ff" stroke="#46516b" stroke-width="2"/>
+<path d="M14 67H87M14 82H80M14 97H91M14 112H69M14 127H87" stroke="#c4c9d2" stroke-width="5"/>
+<path d="M14 97H91" stroke="#e6a859" stroke-width="8"/>
+<text x="53" y="53" text-anchor="middle" font-weight="bold" fill="#46516b" font-size="14">PDF / MD</text>
+</g>
+<g transform="translate(302 127)">
+<path d="M0 0H129L153 17 129 34H0Z" fill="#d9e0f0"/><path d="M13 47H159L183 64 159 81H13Z" fill="#e6a859"/><path d="M0 94H129L153 111 129 128H0Z" fill="#d9e0f0"/>
+<path d="M15 17H110M28 64H138M15 111H110" stroke="#62718b" stroke-width="3"/>
+<text x="85" y="151" font-size="15" fill="#46516b" text-anchor="middle">Indexed chunks</text>
+</g>
+<g transform="translate(537 119)">
+<circle cx="65" cy="65" r="62" fill="#2d344c"/>
+<g fill="#a7b5d4"><circle cx="31" cy="52" r="4"/><circle cx="80" cy="39" r="5"/><circle cx="53" cy="91" r="5"/><circle cx="101" cy="84" r="5"/><circle cx="47" cy="21" r="4"/></g>
+<path d="M70 71 80 39 101 84 53 91Z" fill="none" stroke="#e6a859" stroke-width="2"/>
+<circle cx="70" cy="71" r="10" fill="#e6a859"/>
+<path d="M60 71H80M70 61V81" stroke="#2d344c" stroke-width="2"/>
+<text x="65" y="153" font-size="15" fill="#46516b" text-anchor="middle">FAISS search</text>
+</g>
+<g transform="translate(755 125)">
+<rect width="380" height="143" rx="15" fill="#fff" stroke="#d8d4dd" stroke-width="2"/>
+<rect x="130" y="12" width="232" height="33" rx="15" fill="#e1e7f3"/>
+<text x="246" y="33" fill="#28354d" font-size="15" text-anchor="middle">Ask a question about your files</text>
+<circle cx="28" cy="76" r="14" fill="#2d344c"/><path d="M23 76h10M28 71v10" stroke="#fff" stroke-width="2"/>
+<text x="51" y="76" font-size="16" font-weight="bold" fill="#28354d">LongCat response</text>
+<path d="M51 91H347M51 104H300" stroke="#bec8d6" stroke-width="5" stroke-linecap="round"/>
+<rect x="51" y="116" width="125" height="18" rx="9" fill="#f6e4c3"/><text x="63" y="129" font-size="12" fill="#744a16">Retrieved context</text>
+</g>
+</g></svg>
