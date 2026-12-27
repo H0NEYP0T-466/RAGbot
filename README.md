@@ -1,4 +1,6 @@
-# RAGbot
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="RAGbot — Ask questions against your documents">
+</h1>
 
 <p align="center">
 
