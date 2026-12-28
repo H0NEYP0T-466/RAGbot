@@ -1,31 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">RAGbot</title><desc id="desc">An oversized green conversation bubble emerges from a softly shaded fan of document pages.</desc>
-<defs>
-<linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d4dedb"/></linearGradient>
-<linearGradient id="talk" x2="0" y2="1"><stop stop-color="#27b890"/><stop offset="1" stop-color="#08765e"/></linearGradient>
-</defs>
-<rect width="1200" height="300" rx="18" fill="#e9f2ee"/>
-<path d="M0 241C234 193 248 305 447 247S774 242 1200 80V300H0Z" fill="#dcece4"/>
-<ellipse cx="310" cy="266" rx="234" ry="18" fill="#9dc8b6" opacity=".36"/>
-<g transform="translate(209 35) rotate(-17 102 102)">
-<rect x="5" y="8" width="194" height="231" rx="12" fill="#789e8c" opacity=".25"/>
-<path d="M0 0H151L194 43V230H0Z" fill="url(#paper)" stroke="#8bb0a2" stroke-width="1.5"/>
-<path d="M151 0V43H194" fill="#c4dcd0"/>
-<path d="M19 62H161M19 78H174M19 94H152M19 125H163M19 141H136M19 157H171M19 188H143" stroke="#b6c9c1" stroke-width="6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>RAGbot</title><desc>Three nearby document vectors match a question in a schematic FAISS search.</desc>
+<path fill="#092f39" d="M0 0h1200v300H0z"/>
+<text x="51" y="153" font-size="122" font-family="Arial,sans-serif" font-weight="bold" fill="#fff">RAG<tspan fill="#87e6ba">bot</tspan></text>
+<text x="57" y="213" font-size="32" font-family="Arial,sans-serif" fill="#d2ebee">Document search with FAISS</text>
+<g stroke="#66949d" stroke-width="17" stroke-linecap="round">
+<path d="M635 75h1m38 41h1m15-70h1m51 27h1M647 192h1m49 24h1m28-49h1m29 85h1M1040 60h1m70 12h1m-26 31h1m54 61h1m-50 57h1m-63 26h1m13-69h1"/>
 </g>
-<g transform="translate(253 29) rotate(11 95 110)">
-<rect x="6" y="9" width="190" height="230" rx="12" fill="#749f8b" opacity=".25"/>
-<path d="M0 0H147L190 43V230H0Z" fill="#fafffc" stroke="#8eb9a8" stroke-width="2"/>
-<path d="M147 0V43H190" fill="#c8e3d5"/>
-<path d="M20 64H157M20 82H168M20 100H144M20 134H157M20 152H168M20 170H123" stroke="#c0d2c9" stroke-width="7" stroke-linecap="round"/>
-<path d="M20 100H144" stroke="#6ed4b2" stroke-width="13" stroke-linecap="round" opacity=".67"/>
-</g>
-<g transform="translate(77 112)">
-<path d="M17 10H257Q279 10 279 33V97Q279 122 254 122H97L52 151 57 122H17Q-5 122-5 99V33Q-5 10 17 10Z" fill="#225f51" opacity=".23"/>
-<path d="M17 0H257Q279 0 279 23V87Q279 112 254 112H97L52 141 57 112H17Q-5 112-5 89V23Q-5 0 17 0Z" fill="url(#talk)"/>
-<g fill="#eafff7"><circle cx="57" cy="56" r="11"/><circle cx="137" cy="56" r="11"/><circle cx="217" cy="56" r="11"/></g>
-</g>
-<text x="560" y="153" font-family="Arial,Helvetica,sans-serif" font-size="106" font-weight="bold" letter-spacing="-6" fill="#263f37">RAG<tspan fill="#0d916e">bot</tspan></text>
-<text x="567" y="203" font-family="sans-serif" font-size="28" fill="#426255">Turn your documents into answers.</text>
-<path d="M1116 55V85M1101 70H1131" stroke="#10a37f" stroke-width="3" stroke-linecap="round"/><circle cx="1151" cy="105" r="4" fill="#80bea7"/>
+<circle cx="887" cy="149" r="118" fill="#124952" stroke="#87e6ba" stroke-dasharray="7 7" stroke-width="3"/>
+<path stroke="#87e6ba" stroke-width="3" fill="none" d="M815 121L887 149L947 86M887 149L917 229"/>
+<g fill="#87e6ba"><circle cx="815" cy="121" r="14"/><circle cx="947" cy="86" r="14"/><circle cx="917" cy="229" r="14"/></g>
+<circle cx="887" cy="149" r="34" fill="#ffd06b"/>
+<text x="887" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="47" font-weight="bold" fill="#092f39">?</text>
 </svg>
